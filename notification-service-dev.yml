@@ -1,0 +1,11 @@
+global:
+  message: Welcome to notification service dev environment!!
+server:
+  port: 8087
+message: Hello from Notification Dev!
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
