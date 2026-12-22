@@ -1,0 +1,12 @@
+global:
+  message: Welcome to gateway service dev environment!!
+server:
+  port: 8080
+message: Hello from Gateway Dev!
+spring:
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
