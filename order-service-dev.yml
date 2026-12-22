@@ -4,17 +4,5 @@ server:
   port: 8084
 message: Hello from Order Dev!
 spring:
-  datasource:
-    url: jdbc:h2:mem:order_master
-    username: sa
-    password:
-    driverClassName: org.h2.Driver
   jpa:
-    hibernate:
-      ddl-auto: update
     show-sql: true
-  rabbitmq:
-    host: localhost
-    port: 5672
-    username: guest
-    password: guest
