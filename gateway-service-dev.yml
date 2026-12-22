@@ -1,7 +1,7 @@
 global:
   message: Welcome to gateway service dev environment!!
 server:
-  port: 8080
+  port: 8089
 message: Hello from Gateway Dev!
 spring:
   cloud:
